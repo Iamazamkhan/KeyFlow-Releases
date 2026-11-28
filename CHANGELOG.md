@@ -2,6 +2,9 @@
 
 All notable changes to KeyFlow. Downloads are on the [Releases page](https://github.com/Iamazamkhan/KeyFlow-Releases/releases).
 
+## 0.8.8 — 2026-11-28
+- Automatic updates: KeyFlow tells you when a new version is out (tray notice, and Settings → About). One click downloads and installs it, then KeyFlow reopens with all your settings. Turn it off in Settings → General.
+
 ## 0.8.7 — 2026-11-28
 - Fixed "Switch Media App failed: ClassFactory cannot supply requested class" on PCs without Windows' media controls (for example Windows "N" editions). Play/pause and skip now use the media keys there, and Switch Media App explains how to add the Media Feature Pack.
 

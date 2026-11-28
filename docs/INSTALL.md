@@ -28,9 +28,13 @@ Prefer a single file? Download **KeyFlow.exe** from the same release instead, pu
 
 ## Update
 
-Download the new **KeyFlow-Setup.exe** and run it. It closes KeyFlow if it's running and replaces the old version.
+From version 0.8.8, KeyFlow checks for updates by itself once a day. When a new version is out, a notice pops up by the clock. Click it (or go to **Settings → About**) and click **UPDATE TO …**. KeyFlow downloads the new version, installs it and reopens in a few seconds. Your settings, hotkeys, deck and moods are kept.
 
-Your settings, hotkeys, deck and moods are kept: they're stored separately from the app.
+You can also click **CHECK FOR UPDATES** in **Settings → About** any time, or turn automatic checks off in **Settings → General**.
+
+**On 0.8.7 or older**, or if you'd rather do it by hand: download the new **KeyFlow-Setup.exe** and run it. It closes KeyFlow if it's running and replaces the old version.
+
+**Using the single KeyFlow.exe?** KeyFlow still tells you about new versions, and its button opens the download page. Exit KeyFlow from the tray and replace the old file with the new one.
 
 ## Where settings are stored
 
