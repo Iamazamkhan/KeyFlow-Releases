@@ -2,6 +2,9 @@
 
 All notable changes to KeyFlow. Downloads are on the [Releases page](https://github.com/Iamazamkhan/KeyFlow-Releases/releases).
 
+## 0.8.7 — 2026-11-28
+- Fixed "Switch Media App failed: ClassFactory cannot supply requested class" on PCs without Windows' media controls (for example Windows "N" editions). Play/pause and skip now use the media keys there, and Switch Media App explains how to add the Media Feature Pack.
+
 ## 0.8.6 — 2026-11-28
 - Fixed the mini deck cutting off its bottom row after you changed the tiles per row and switched back.
 - GOAT's Theme: the theme note no longer mentions Mochi.
